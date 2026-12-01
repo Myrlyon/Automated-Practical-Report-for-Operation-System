@@ -1,0 +1,7 @@
+[0.041] Ignoring unknown config key: window_padding_height
+[0.041] Ignoring unknown config key: show_window_resize_notification
+[0.041] Ignoring unknown config key: single_instance
+[0.041] Ignoring invalid config line: '[terminal.shell]'
+[0.041] Ignoring unknown config key: program
+[0.041] Ignoring unknown config key: args
+[1.135] [glfw error 65544]: Notify: Failed to get server capabilities error: org.freedesktop.DBus.Error.NoReply: Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.
